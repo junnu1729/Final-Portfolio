@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    cursor: none;
+  }
+
+  @media (pointer: coarse) {
+    * {
+      cursor: auto;
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(124, 58, 237, 0.4) rgba(15, 23, 42, 1);
+  }
+
+  body {
+    overflow-x: hidden;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0f172a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(124, 58, 237, 0.4);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(124, 58, 237, 0.6);
+  }
+
+  ::selection {
+    background: rgba(124, 58, 237, 0.3);
+    color: white;
+  }
+}
+
+@layer components {
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+
+  /* Gradient text animation */
+  .animate-gradient-text {
+    background-size: 200% auto;
+    animation: gradient-shift 3s ease infinite;
+  }
+
+  @keyframes gradient-shift {
+    0% { background-position: 0% center; }
+    50% { background-position: 100% center; }
+    100% { background-position: 0% center; }
+  }
+
+  /* Glow effect for glass cards */
+  .glass-glow {
+    box-shadow:
+      0 0 20px rgba(124, 58, 237, 0.05),
+      0 0 40px rgba(6, 182, 212, 0.03);
+  }
+
+  .glass-glow:hover {
+    box-shadow:
+      0 0 30px rgba(124, 58, 237, 0.1),
+      0 0 60px rgba(6, 182, 212, 0.06);
+  }
+}
+
+@layer utilities {
+  /* Noise overlay */
+  .noise-overlay::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.02;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1;
+  }
+}
+
+/* Light mode overrides */
+.light body,
+.light .bg-dark-950 {
+  background-color: #f8fafc;
+}
+
+.light .text-white {
+  color: #0f172a;
+}
+
+.light .text-dark-200 {
+  color: #334155;
+}
+
+.light .text-dark-300 {
+  color: #475569;
+}
+
+.light .text-dark-400 {
+  color: #64748b;
+}
+
+.light .text-dark-500 {
+  color: #94a3b8;
+}
+
+.light .bg-white\/5,
+.light .bg-dark-900 {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.light .border-white\/10,
+.light .border-white\/5 {
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.light .bg-dark-800 {
+  background-color: #e2e8f0;
+}
+
+.light .bg-dark-950\/80 {
+  background-color: rgba(248, 250, 252, 0.8);
+}
+
+.light .backdrop-blur-xl {
+  backdrop-filter: blur(24px);
+}

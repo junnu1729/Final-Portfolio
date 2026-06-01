@@ -51,15 +51,15 @@ export default function Contact() {
   };
 
   const contactInfo = [
-    { icon: MapPin, label: 'Location', value: 'India' },
-    { icon: Mail, label: 'Email', value: 'hello@example.com' },
-    { icon: Phone, label: 'Phone', value: '+91 98765 43210' },
+    { icon: MapPin, label: 'Location', value: 'Kurnool, India' },
+    { icon: Mail, label: 'Email', value: 'bashajuned143@gmail.com' },
+    { icon: Phone, label: 'Phone', value: '+91 80084 63790' },
   ];
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-    { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
+    { icon: Github, href: 'https://github.com/junnu1729', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://linkedin.com/in/junedjunnu', label: 'LinkedIn' },
+    { icon: Twitter, href: 'https://x.com/basha_june37232', label: 'Twitter' },
   ];
 
   const inputClass = (field: string) =>

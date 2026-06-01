@@ -57,27 +57,27 @@ export interface Testimonial {
 export const testimonials: Testimonial[] = [
   {
     id: 1,
-    name: 'Sarah Chen',
-    role: 'Engineering Manager',
-    company: 'TechCorp Solutions',
-    content: 'One of the most talented interns I\'ve worked with. Delivered production-ready code from day one and brought innovative solutions to our scaling challenges.',
-    avatar: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150',
+    name: 'Poorna Hari',
+    role: 'Founder & CEO',
+    company: 'Mastervance',
+    content: 'Your work was good,and your coordination with the team was also good. Your updates regarding tasks were clear and timely. You are capable of learning new things quickly. One thing to improve is informing about leaves in advance and giving better priority to assigned work. Overall, your performance was good, and we appreciate your efforts during the internship.',
+    avatar: 'https://media.licdn.com/dms/image/v2/D5603AQFzl9eiYSCxrw/profile-displayphoto-shrink_200_200/B56ZedNsCbH8Ac-/0/1750689301633?e=2147483647&v=beta&t=99x3NYfRddb1zjvdccNhq6mzvuvNhJi-m3dImRNaxks',
     rating: 5,
   },
   {
     id: 2,
-    name: 'Dr. Raj Patel',
-    role: 'Research Director',
-    company: 'DataVerse Labs',
-    content: 'Exceptional ability to translate research concepts into working prototypes. The defect detection system he built exceeded our accuracy benchmarks significantly.',
-    avatar: 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150',
+    name: 'Karthik',
+    role: 'Co Founder & CTO',
+    company: 'Mastervance',
+    content: 'You did the best work, you are accountable and the improvement part works on your creativity..  All the best ✨',
+    avatar: 'https://media.licdn.com/dms/image/v2/D5603AQG5sxMea5uw2A/profile-displayphoto-scale_200_200/B56ZnE8ulNI8Ak-/0/1759945882481?e=2147483647&v=beta&t=jiYPkJBttLWQHw319lClYZg2ZTYeyFBUNeYRZDYbq7g',
     rating: 5,
   },
   {
     id: 3,
-    name: 'Emily Rodriguez',
+    name: 'Malleshwari',
     role: 'Startup Founder',
-    company: 'GreenLeaf Commerce',
+    company: 'Mastervance',
     content: 'Built our entire e-commerce platform from scratch. Professional, communicative, and delivered ahead of schedule. The site handles thousands of daily transactions flawlessly.',
     avatar: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150',
     rating: 5,
@@ -87,8 +87,8 @@ export const testimonials: Testimonial[] = [
 export const stats = [
   { label: 'Projects Completed', value: 25, suffix: '+' },
   { label: 'GitHub Repos', value: 40, suffix: '+' },
-  { label: 'Happy Clients', value: 15, suffix: '+' },
-  { label: 'LeetCode Problems', value: 500, suffix: '+' },
+  { label: 'Happy Clients', value: 5, suffix: '+' },
+  { label: 'LeetCode Problems', value: 100, suffix: '+' },
 ];
 
 export const socialLinks = [

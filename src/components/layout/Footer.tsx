@@ -11,10 +11,10 @@ const navLinks = [
 ];
 
 const socialLinks = [
-  { icon: Github, href: 'https://github.com', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-  { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
-  { icon: Mail, href: 'mailto:hello@example.com', label: 'Email' },
+  { icon: Github, href: 'https://github.com/junnu1729', label: 'GitHub' },
+  { icon: Linkedin, href: 'https://linkedin.com/in/junedjunnu', label: 'LinkedIn' },
+  { icon: Twitter, href: 'https://x.com/basha_june37232', label: 'Twitter' },
+  {icon: Mail, href: 'https://mail.google.com/mail/?view=cm&fs=1&to=bashajuned143@gmail.com', label: 'Email'}
 ];
 
 export default function Footer() {
@@ -81,7 +81,7 @@ export default function Footer() {
 
         <div className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-dark-500 text-sm flex items-center gap-1">
-            Built with <Heart size={14} className="text-primary-400 fill-primary-400" /> by Alex Chen &copy; {new Date().getFullYear()}
+            Built with <Heart size={14} className="text-primary-400 fill-primary-400" /> by Juned &copy; {new Date().getFullYear()}
           </p>
           <motion.button
             whileHover={{ scale: 1.1 }}

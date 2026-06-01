@@ -12,41 +12,41 @@ export const experiences: Experience[] = [
   {
     id: 1,
     role: 'Full Stack Developer Intern',
-    company: 'TechCorp Solutions',
-    duration: 'Jun 2025 - Aug 2025',
-    description: 'Built and deployed microservices for enterprise client management platform.',
-    achievements: [
-      'Reduced API response time by 40% through query optimization',
-      'Implemented real-time notification system serving 10K+ users',
-      'Led frontend migration from jQuery to React',
+    company: 'Mastervance',
+    duration: 'Dec 2025 - Feb 2025',
+    description: 'Built and deployed a fullstack application for enterprise client management platform.',
+achievements: [
+      'Delivered 5+ production-ready full-stack applications',
+      'Improved application performance through backend optimization',
+      'Implemented secure authentication and role-based access control'
     ],
     type: 'internship',
   },
   {
     id: 2,
-    role: 'AI/ML Research Intern',
-    company: 'DataVerse Labs',
-    duration: 'Jan 2025 - May 2025',
-    description: 'Developed computer vision models for automated quality inspection in manufacturing.',
+    role: 'AI/ML Intern',
+    company: 'SmartBridge Educational pvt. limited',
+    duration: 'May 2025 - Jul 2025',
+    description: 'Developed Butterfly Species Classification.',
     achievements: [
-      'Achieved 97% defect detection accuracy with custom CNN architecture',
-      'Published findings in IEEE conference proceedings',
-      'Deployed model on edge devices for real-time inference',
+      'Developed an AI-powered butterfly species classification system',
+      'Integrated deep learning model with a Flask-based web interface',
+      'Improved prediction accuracy through image augmentation techniques'
     ],
     type: 'internship',
   },
   {
     id: 3,
-    role: 'Freelance Web Developer',
-    company: 'Self-employed',
-    duration: 'Mar 2024 - Present',
+    role: 'Python Developer',
+    company: 'Zaalima Web Development',
+    duration: 'Mar 2025 - Jun 2025',
     description: 'Delivered custom web solutions for startups and small businesses.',
-    achievements: [
-      'Completed 15+ projects across e-commerce, SaaS, and portfolio sites',
-      'Maintained 5-star client satisfaction rating',
-      'Built reusable component library for faster delivery',
+achievements: [
+      'Automated repetitive business workflows using Python and AI',
+      'Developed intelligent task automation solutions to improve efficiency',
+      'Integrated cloud services and automation tools for seamless operations'
     ],
-    type: 'freelance',
+    type: 'internship',
   },
 ];
 
@@ -62,19 +62,19 @@ export interface Education {
 export const education: Education[] = [
   {
     id: 1,
-    degree: 'B.Tech in Computer Science Engineering',
-    institution: 'National Institute of Technology',
-    duration: '2022 - 2026',
-    grade: '8.7/10 CGPA',
-    highlights: ['Dean\'s List - 4 semesters', 'Technical Head - Coding Club', 'Hackathon Winner - TechFest 2024'],
+    degree: 'B.Tech in Electronics and Communication Engineering',
+    institution: 'G Pullaiah College of Engineering and Technology',
+    duration: '2023 - 2027',
+    grade: '8.9/10 CGPA',
+    highlights: ['Dean\'s List - 4 semesters', 'Technical Head - Coding Club', 'Hackathon Winner - TechFest 2026'],
   },
   {
     id: 2,
     degree: 'Higher Secondary (XII)',
     institution: 'Central Board of Secondary Education',
-    duration: '2020 - 2022',
-    grade: '92.4%',
-    highlights: ['School Topper in Mathematics', 'Science Olympiad Gold Medalist'],
+    duration: '2021 - 2023',
+    grade: '90%',
+    highlights: ['College Topper in Mathematics', 'Top 10th ranker in whole college'],
   },
 ];
 
@@ -87,10 +87,10 @@ export interface Certificate {
 }
 
 export const certificates: Certificate[] = [
-  { id: 1, title: 'AWS Cloud Practitioner', issuer: 'Amazon Web Services', date: 'Mar 2025', credentialUrl: '#' },
-  { id: 2, title: 'TensorFlow Developer', issuer: 'Google', date: 'Jan 2025', credentialUrl: '#' },
-  { id: 3, title: 'Meta Frontend Developer', issuer: 'Meta (Coursera)', date: 'Oct 2024', credentialUrl: '#' },
-  { id: 4, title: 'Docker Certified Associate', issuer: 'Docker Inc.', date: 'Aug 2024', credentialUrl: '#' },
+  { id: 1, title: 'Fundamentals of Deep Learning', issuer: 'Nvidia', date: 'Mar 2026', credentialUrl: 'https://www.linkedin.com/posts/junedjunnu_nvidia-deeplearning-artificialintelligence-share-7466784517039632384-W8Iu/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFlqHcUBHJwLaGP42aMIQgozyOkGIKj842w' },
+  { id: 2, title: 'Certified System Administrator (CSA)', issuer: 'ServiceNow', date: 'May 2026', credentialUrl: 'https://www.linkedin.com/posts/junedjunnu_servicenow-csa-certified-activity-7460522093923799040-kCVF?utm_source=share&utm_medium=member_android&rcm=ACoAAFlqHcUBHJwLaGP42aMIQgozyOkGIKj842w' },
+  { id: 3, title: 'Certified Application Developer (CAD)', issuer: 'ServieNow', date: 'Jun 2026', credentialUrl: '#' },
+  { id: 4, title: 'Python', issuer: 'Hacker Rank', date: 'Mar 2025', credentialUrl: 'https://www.linkedin.com/posts/junedjunnu_excited-to-share-my-hackerrank-certificate-activity-7401863428304441344-uFHs?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFlqHcUBHJwLaGP42aMIQgozyOkGIKj842w' },
 ];
 
 export interface Achievement {
@@ -101,7 +101,7 @@ export interface Achievement {
 }
 
 export const achievements: Achievement[] = [
-  { id: 1, title: 'Smart India Hackathon Winner', description: 'Won the national-level hackathon with an AI-driven waste management solution.', date: 'Dec 2024' },
-  { id: 2, title: 'Google Summer of Code Contributor', description: 'Contributed to an open-source ML library for data preprocessing pipelines.', date: 'Aug 2024' },
-  { id: 3, title: 'LeetCode Rating 1850+', description: 'Solved 500+ problems with consistent daily practice.', date: 'Ongoing' },
+  { id: 1, title: 'Top at SI coding round', description: 'Got the top rank in the Smart Interviews Coding round', date: 'Dec 2025' },
+  { id: 2, title: 'Co-Founder of Ekalavya', description: 'Co-founded a student organization focused on promoting technical skills and innovation', date: 'Apr 2025' },
+  { id: 3, title: 'College Top Ranker', description: 'College top second ranker in over all semesters', date: 'Ongoing' },
 ];

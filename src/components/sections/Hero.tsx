@@ -75,7 +75,7 @@ export default function Hero() {
             >
               Hi, I'm{' '}
               <span className="bg-gradient-to-r from-primary-400 via-cyan-400 to-primary-400 bg-clip-text text-transparent bg-[length:200%_auto] animate-shimmer">
-                Alex Chen
+                Juned
               </span>
             </motion.h1>
 
@@ -110,7 +110,12 @@ export default function Hero() {
               <GlowButton variant="primary" onClick={scrollToProjects} icon={<ArrowRight size={18} />}>
                 View Projects
               </GlowButton>
-              <GlowButton variant="secondary" icon={<Download size={18} />} href="#">
+              <GlowButton
+                variant="secondary"
+                icon={<Download size={18} />}
+                href="/Juned_AIFullStack_Resume.pdf"
+                download="Juned_AIFullStack_Resume.pdf"
+              >
                 Download Resume
               </GlowButton>
               <GlowButton variant="outline" onClick={scrollToContact}>
@@ -160,9 +165,9 @@ export default function Hero() {
               {/* Profile image */}
               <div className="absolute inset-4 rounded-full overflow-hidden">
                 <img
-                  src="https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  src="/Juned2.jpeg"
                   alt="Profile"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top scale-125 translate-y-8 -translate-x-11"
                 />
               </div>
               {/* Floating accent */}

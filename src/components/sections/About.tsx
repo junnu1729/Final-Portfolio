@@ -5,10 +5,10 @@ import GlassCard from '../ui/GlassCard';
 import { education } from '../../data/experience';
 
 const highlights = [
-  { icon: Code2, label: '3+ Years', desc: 'Coding Experience' },
+  { icon: Code2, label: '1+ Years', desc: 'Coding Experience' },
   { icon: Briefcase, label: '15+', desc: 'Projects Delivered' },
-  { icon: GraduationCap, label: '8.7 CGPA', desc: 'Academic Score' },
-  { icon: MapPin, label: 'India', desc: 'Based In' },
+  { icon: GraduationCap, label: '8.9 CGPA', desc: 'Academic Score' },
+  { icon: MapPin, label: 'Kurnool, India', desc: 'Based In' },
 ];
 
 export default function About() {
@@ -27,7 +27,7 @@ export default function About() {
               transition={{ duration: 0.6 }}
             >
               <p className="text-dark-300 leading-relaxed text-lg mb-6">
-                I'm a final-year Computer Science Engineering student with a deep passion
+                I'm a final-year Electronics and Communication Engineering student with a deep passion
                 for building technology that matters. My journey spans full-stack web
                 development and artificial intelligence, where I bring ideas to life with
                 clean code and creative solutions.

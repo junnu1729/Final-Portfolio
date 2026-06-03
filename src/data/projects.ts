@@ -14,20 +14,42 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  {
-    id: 1,
-    title: 'AI Butterfly Species Classification',
-    category: 'AI/ML',
-    description: 'Deep learning model that classifies butterfly species from images with 95% accuracy using CNN architectures and transfer learning.',
-    problemStatement: 'Manual butterfly identification is slow and error-prone. Conservationists need automated tools for rapid species monitoring.',
-    features: ['Real-time image classification', '95%+ accuracy across 50 species', 'REST API for mobile integration', 'Interactive web dashboard', 'Batch processing support'],
-    technologies: ['Python', 'TensorFlow', 'OpenCV', 'Flask', 'React', 'PostgreSQL'],
-    challenges: ['Limited training data for rare species', 'Variation in lighting and angles', 'Real-time inference optimization'],
-    futureImprovements: ['Expand to 200+ species', 'Mobile app with camera integration', 'Geo-tagged sighting database'],
-    image: 'https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=600',
-    liveUrl: 'https://github.com/junnu1729/butter',
-    githubUrl: 'https://github.com/junnu1729/butter',
-  },
+{
+  id: 1,
+  title: 'Breast Cancer Detection using Machine Learning',
+  category: 'AI/ML',
+  description: 'Machine Learning model that predicts breast cancer diagnosis using clinical dataset features with 95.9% classification accuracy.',
+  problemStatement: 'Early detection of breast cancer is critical for effective treatment. Manual diagnosis can be time-consuming and prone to errors, requiring an intelligent system for accurate prediction and analysis.',
+  features: [
+    '95.9% classification accuracy',
+    'Data preprocessing and feature engineering',
+    'Exploratory Data Analysis (EDA)',
+    'Confusion matrix and performance metrics',
+    'Prediction generation using supervised learning'
+  ],
+  technologies: [
+    'Python',
+    'Scikit-learn',
+    'Pandas',
+    'NumPy',
+    'Machine Learning'
+  ],
+  challenges: [
+    'Handling missing and noisy healthcare data',
+    'Feature selection and optimization',
+    'Preventing model overfitting',
+    'Ensuring reliable prediction accuracy'
+  ],
+  futureImprovements: [
+    'Deploy as a web application',
+    'Integrate deep learning models',
+    'Support real-time patient data analysis',
+    'Add explainable AI (XAI) features for medical insights'
+  ],
+  image: 'https://images.pexels.com/photos/4225920/pexels-photo-4225920.jpeg?auto=compress&cs=tinysrgb&w=600',
+  liveUrl: 'https://github.com/junnu1729/AI-/blob/main/Data_Preprocessing_Template.ipynb',
+  githubUrl: 'https://github.com/junnu1729/AI-/blob/main/Data_Preprocessing_Template.ipynb',
+},
   {
     id: 2,
     title: 'Smart Study Assistant',
@@ -140,6 +162,20 @@ export const projects: Project[] = [
     image: 'https://images.pexels.com/photos/3952234/pexels-photo-3952234.jpeg?auto=compress&cs=tinysrgb&w=600',
     liveUrl: 'https://github.com/junnu1729/AI-projects',
     githubUrl: 'https://github.com/junnu1729/AI-projects',
+  },
+    {
+    id: 10,
+    title: 'AI Butterfly Species Classification',
+    category: 'AI/ML',
+    description: 'Deep learning model that classifies butterfly species from images with 95% accuracy using CNN architectures and transfer learning.',
+    problemStatement: 'Manual butterfly identification is slow and error-prone. Conservationists need automated tools for rapid species monitoring.',
+    features: ['Real-time image classification', '95%+ accuracy across 50 species', 'REST API for mobile integration', 'Interactive web dashboard', 'Batch processing support'],
+    technologies: ['Python', 'TensorFlow', 'OpenCV', 'Flask', 'React', 'PostgreSQL'],
+    challenges: ['Limited training data for rare species', 'Variation in lighting and angles', 'Real-time inference optimization'],
+    futureImprovements: ['Expand to 200+ species', 'Mobile app with camera integration', 'Geo-tagged sighting database'],
+    image: 'https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=600',
+    liveUrl: 'https://github.com/junnu1729/butter',
+    githubUrl: 'https://github.com/junnu1729/butter',
   },
 ];
 
